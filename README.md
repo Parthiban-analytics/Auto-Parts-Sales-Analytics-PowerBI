@@ -27,6 +27,6 @@ An end-to-end Business Intelligence dashboard analyzing revenue, profit margins,
 ![Quality & Inventory](03_quality_inventory.png)
 
 ## Repository Files
-- `Auto_Parts_Sales_Analytics_Dashboard_Final.pbix` – Interactive Power BI report file
-- `Auto_Parts_Sales_Analytics_Dashboard.pdf` – Static 3-page PDF export
+- `Auto_Parts_Sales_Analytics_Dashboard.pdf` – 3-page interactive-layout PDF report export
 - `auto_parts_theme.json` – Custom Power BI JSON theme configuration
+- `01_executive_overview.png` / `02_product_performance.png` / `03_quality_inventory.png` – High-resolution dashboard page previews
